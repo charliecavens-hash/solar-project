@@ -1,0 +1,11 @@
+.venv/
+notebooks/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+data/raw/
+data/processed/
+output/
+
+.ipynb_checkpoints/
